@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <rect width="512" height="512" fill="#F5F7F6"/>
+  <g fill="none" stroke="#232528" stroke-width="24" stroke-linecap="round">
+    <circle cx="256" cy="256" r="196"/>
+    <path d="M 390 256 A 134 134 0 1 0 330 368"/>
+    <circle cx="364" cy="340" r="4" fill="#232528"/>
+    <path d="M 192 204 A 82 82 0 0 1 320 204"/>
+    <path d="M 192 308 A 82 82 0 0 0 320 308"/>
+  </g>
+  <text x="256" y="274" text-anchor="middle" fill="#232528"
+        font-family="Inter, -apple-system, BlinkMacSystemFont, 'Helvetica Neue', sans-serif"
+        font-size="68" font-weight="700" letter-spacing="4">MODO</text>
+</svg>
