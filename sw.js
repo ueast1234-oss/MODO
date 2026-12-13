@@ -1,11 +1,11 @@
-const CACHE_NAME = 'modo-cache-v3';
+const CACHE_NAME = 'modo-cache-v4';
 const ASSETS = [
   './',
   './index.html',
   './style.css',
   './App.js',
   './manifest.json',
-  './icon-v2.png'
+  './icon-v3.png'
 ];
 
 self.addEventListener('install', (event) => {
