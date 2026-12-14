@@ -1,18 +1,18 @@
 {
   "name": "MODO",
   "short_name": "MODO",
-  "description": "ローカル完結型・学生向けスケジュール＆課題管理PWA",
+  "description": "課題・予定・試験をひとつにまとめる学生向けPWA",
   "start_url": "./index.html",
   "scope": "./",
   "display": "standalone",
   "orientation": "portrait",
-  "background_color": "#F5F7F6",
-  "theme_color": "#F5F7F6",
+  "background_color": "#F2F5F8",
+  "theme_color": "#F2F5F8",
   "icons": [
     {
-      "src": "./icon-v4.png",
-      "sizes": "512x512",
-      "type": "image/png",
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
       "purpose": "any maskable"
     }
   ]
