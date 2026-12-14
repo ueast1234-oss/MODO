@@ -1,9 +1,9 @@
-const CACHE_NAME = 'modo-cache-v5';
+const CACHE_NAME = 'modo-cache-v6';
 const ASSETS = [
   './',
   './index.html',
-  './style.css',
-  './App.js',
+  './style.css?v=6',
+  './App.js?v=6',
   './manifest.json',
   './icon-v5.png'
 ];
@@ -31,7 +31,7 @@ self.addEventListener('activate', (event) => {
 self.addEventListener('fetch', (event) => {
   if (event.request.method !== 'GET') return;
   event.respondWith(
-    fetch(event.request)
+    fetch(event.request, { cache: 'no-cache' })
       .then((response) => {
         const clone = response.clone();
         caches.open(CACHE_NAME).then((cache) => cache.put(event.request, clone));
