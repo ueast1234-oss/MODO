@@ -782,8 +782,7 @@ button {
 }
 
 /* Tasks & Exams Toolbars */
-.tasks-toolbar,
-.exams-toolbar {
+.tasks-toolbar {
   display: flex;
   align-items: center;
   justify-content: space-between;
@@ -791,14 +790,48 @@ button {
   margin-bottom: 10px;
 }
 
+.tasks-toolbar .pill-switch {
+  flex: 1;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  padding: 4px;
+}
+
+.tasks-toolbar .pill-btn {
+  padding: 8px 10px;
+  font-size: 13.5px;
+  font-weight: 700;
+  text-align: center;
+}
+
+.exams-toolbar {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 14px;
+}
+
+.exams-toolbar .pill-switch {
+  width: 100%;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  padding: 4px;
+}
+
+.exams-toolbar .pill-btn {
+  padding: 10px 12px;
+  font-size: 14px;
+  font-weight: 700;
+  text-align: center;
+}
+
 .compact-select {
   background: var(--bg-card);
   border: 1px solid var(--border);
-  border-radius: 10px;
+  border-radius: 11px;
   padding: 6px 10px;
-  font-size: 12.5px;
+  font-size: 13px;
   font-weight: 600;
-  height: 34px;
+  height: 40px;
 }
 
 .filter-dropdown-row {
