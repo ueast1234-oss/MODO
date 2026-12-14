@@ -211,15 +211,9 @@ button {
   transform: scale(0.92);
 }
 
-.plus-btn {
-  background: var(--accent);
-  border-color: var(--accent);
-  color: var(--accent-contrast);
-}
-
 .plus-icon {
   font-size: 20px;
-  font-weight: 600;
+  font-weight: 500;
   line-height: 1;
   display: inline-block;
   transition: transform 0.22s cubic-bezier(0.2, 0.8, 0.2, 1);

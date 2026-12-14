@@ -451,7 +451,7 @@ function buildHomeTaskCard(todayStr) {
   return `
     <article class="card">
       <div class="card-head">
-        <h2 class="card-title">優先課題</h2>
+        <h2 class="card-title">課題</h2>
         <span class="badge-pill ${totalRemMin > 0 ? 'urgent' : ''}">残り ${totalRemMin}分</span>
       </div>
       ${listHtml}
