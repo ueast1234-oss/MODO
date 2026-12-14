@@ -5,8 +5,8 @@
 const STORAGE_KEY = 'modo_app_data_v2';
 
 const THEME_META_COLORS = {
-  'light-mist': '#F2F5F8',
-  'night-charcoal': '#16191E',
+  'light-mist': '#E8EEF4',
+  'night-charcoal': '#111419',
   'sage-mist': '#EEF3F0',
   'dusty-rose': '#F5EFEF'
 };
