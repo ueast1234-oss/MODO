@@ -11,7 +11,7 @@
   <link rel="manifest" href="./manifest.json" />
   <link rel="icon" href="./icon-v5.png" type="image/png" />
   <link rel="apple-touch-icon" href="./icon-v5.png" />
-  <link rel="stylesheet" href="./style.css?v=6" />
+  <link rel="stylesheet" href="./style.css?v=7" />
 </head>
 <body>
   <div id="app" class="app-shell">
@@ -58,12 +58,12 @@
         </div>
 
         <div class="filter-dropdown-row">
-          <select id="taskConditionSelect" class="filter-select" aria-label="期限・重さで絞り込み">
-            <option value="all">期限・重さ：すべて</option>
+          <select id="taskConditionSelect" class="filter-select" aria-label="条件で絞り込み">
+            <option value="all">絞り込み：すべて</option>
             <option value="soon">今日・明日</option>
             <option value="overdue">期限切れ</option>
-            <option value="heavy">残り30分以上</option>
-            <option value="light">残り15分以下</option>
+            <option value="heavy">30分以上</option>
+            <option value="light">15分以下</option>
           </select>
           <select id="taskSubjectSelect" class="filter-select" aria-label="教科で絞り込み">
             <option value="all">教科：すべて</option>
@@ -276,6 +276,6 @@
     </div>
   </div>
 
-  <script src="./App.js?v=6"></script>
+  <script src="./App.js?v=7"></script>
 </body>
 </html>

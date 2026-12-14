@@ -317,8 +317,8 @@ button {
 }
 
 .sub-block-label {
-  font-size: 12px;
-  font-weight: 700;
+  font-size: 13px;
+  font-weight: 800;
   color: var(--text-sub);
 }
 
@@ -462,32 +462,34 @@ button {
 .memo-item {
   display: flex;
   align-items: center;
-  gap: 8px;
-  padding: 7px 9px;
-  border-radius: 9px;
+  gap: 10px;
+  padding: 9px 11px;
+  border-radius: 10px;
   background: var(--bg-card);
   border: 1px solid var(--border);
-  font-size: 13.5px;
+  font-size: 15px;
+  font-weight: 600;
 }
 
 .memo-item + .memo-item {
-  margin-top: 6px;
+  margin-top: 7px;
 }
 
 .memo-item input[type="checkbox"] {
   accent-color: var(--accent);
-  width: 16px;
-  height: 16px;
+  width: 18px;
+  height: 18px;
   flex-shrink: 0;
 }
 
 .event-row {
   display: flex;
   align-items: center;
-  gap: 8px;
-  padding: 7px 0;
+  gap: 9px;
+  padding: 9px 0;
   border-bottom: 1px solid var(--border);
-  font-size: 13.5px;
+  font-size: 15.5px;
+  font-weight: 700;
 }
 
 .event-row:last-child {
@@ -496,8 +498,8 @@ button {
 }
 
 .cat-dot {
-  width: 8px;
-  height: 8px;
+  width: 9px;
+  height: 9px;
   border-radius: 50%;
   flex-shrink: 0;
 }
@@ -509,27 +511,28 @@ button {
 .cat-private { background: var(--cat-private); }
 
 .event-time {
-  font-size: 12px;
-  font-weight: 600;
+  font-size: 13.5px;
+  font-weight: 700;
   color: var(--text-sub);
-  min-width: 42px;
+  min-width: 46px;
 }
 
 .gear-chips-wrap {
   display: flex;
   flex-wrap: wrap;
-  gap: 6px;
+  gap: 8px;
 }
 
 .gear-chip-item {
   display: inline-flex;
   align-items: center;
-  gap: 4px;
-  padding: 5px 8px 5px 10px;
+  gap: 6px;
+  padding: 7px 10px 7px 12px;
   border-radius: 999px;
   background: var(--bg-card);
   border: 1px solid var(--border);
-  font-size: 12.5px;
+  font-size: 14.5px;
+  font-weight: 700;
   transition: opacity 0.15s ease;
 }
 
@@ -544,18 +547,18 @@ button {
 .gear-chip-toggle {
   display: inline-flex;
   align-items: center;
-  gap: 6px;
+  gap: 7px;
 }
 
 .gear-check-box {
-  width: 15px;
-  height: 15px;
-  border-radius: 4px;
+  width: 18px;
+  height: 18px;
+  border-radius: 5px;
   border: 1.5px solid var(--border-strong);
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  font-size: 10px;
+  font-size: 11px;
   color: var(--accent-contrast);
   flex-shrink: 0;
 }
@@ -577,9 +580,9 @@ button {
 }
 
 .empty-hint {
-  font-size: 12.5px;
+  font-size: 13.5px;
   color: var(--text-muted);
-  margin: 2px 0;
+  margin: 3px 0;
 }
 
 /* Home Exam / Quiz Summary Block */
@@ -609,7 +612,7 @@ button {
 }
 
 .home-exam-title {
-  font-size: 13.5px;
+  font-size: 15px;
   font-weight: 700;
   white-space: nowrap;
   overflow: hidden;
@@ -706,8 +709,8 @@ button {
 }
 
 .task-title-text {
-  font-size: 14px;
-  font-weight: 600;
+  font-size: 15.5px;
+  font-weight: 700;
   white-space: nowrap;
   overflow: hidden;
   text-overflow: ellipsis;
@@ -885,7 +888,7 @@ button {
 }
 
 .quiz-title {
-  font-size: 14.5px;
+  font-size: 15.5px;
   font-weight: 700;
   margin: 2px 0;
 }
@@ -959,10 +962,11 @@ button {
 .subtask-row {
   display: flex;
   align-items: center;
-  gap: 8px;
-  padding: 6px 0;
+  gap: 9px;
+  padding: 7px 0;
   border-bottom: 1px solid var(--border);
-  font-size: 13px;
+  font-size: 14.5px;
+  font-weight: 600;
 }
 
 .subtask-row:last-child {

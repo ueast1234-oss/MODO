@@ -1,9 +1,9 @@
-const CACHE_NAME = 'modo-cache-v6';
+const CACHE_NAME = 'modo-cache-v7';
 const ASSETS = [
   './',
   './index.html',
-  './style.css?v=6',
-  './App.js?v=6',
+  './style.css?v=7',
+  './App.js?v=7',
   './manifest.json',
   './icon-v5.png'
 ];
